@@ -9,7 +9,7 @@ Arithmetic
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 General purpose basic arithmetic block with support for addition, subtraction, multiplication, and division.
-This block also shows off the features of 1) feedback loops and 2) inline buffer substitution.
+This block also demonstrates the features of 1) feedback loops and 2) inline buffer substitution.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 File
