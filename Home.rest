@@ -1,5 +1,5 @@
 ============================================
-General processing blocks for Pothos
+General purpose processing blocks
 ============================================
 
 The Pothos-Blocks project contains general blocks used for testing and demonstrative purposes.
