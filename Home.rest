@@ -31,3 +31,40 @@ Misc
 * Dynamic Router - passively forward inputs to outputs based on a configurable mapping.
 * Message to signal - convert an input message to a signal provider.
 * Periodic trigger - generate a well-timed signal event.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Network
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Network blocks are automatically inserted into the topology when blocks cross process and host boundaries.
+The network blocks support flow control, binary streams, as well as serializing arbitrary messages.
+
+* Network sink - send a stream over a network socket.
+* Network source - recv a stream from a network socket.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Serialize
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The serialize blocks can transform an aribitrary stream containing messages and buffers into an mVRL stream and back. The mVRL encoding allows arbitrary stream data to be passed through mediums like network sockets and files and recovered -- even in the event of data loss.
+
+* Serializer - convert an input stream of messages and buffers into a mVRL stream.
+* Deserializer - convert an mVRL stream into a stream of messages and buffers.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Testers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The test blocks are used for unit testing, by allowing the user to feed an input stream with arbitrary data via funtion calls on the feeder source; and by allowing the user to read back the data collected from the collector sink. The data from the collector sink can be compared to the expected result in a unit test.
+Also, the feeder source can generate pseudorandom test plans that can be validated by the collector sink;
+thus automating the generation and validation steps in some test cases.
+
+* Feeder source - feed arbitrary data into an output stream.
+* Collector sink - collect arbitrary data from an input stream.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Waveform
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Waveform source - generate basic waveforms (sine, square...) with a lookup table implementation.
+* Noise source - generate basic noise patterns (gaussian, uniform...) with a lookup table implementation.
