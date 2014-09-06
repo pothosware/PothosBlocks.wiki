@@ -4,6 +4,9 @@ General purpose processing blocks
 
 The Pothos-Blocks project contains general blocks used for testing and demonstrative purposes.
 
+* Browse the code: https://github.com/pothosware/pothos-blocks
+* Open issues: https://github.com/pothosware/pothos-blocks/issues
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Arithmetic
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
