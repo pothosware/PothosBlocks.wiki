@@ -46,6 +46,13 @@ The network blocks support flow control, binary streams, as well as serializing 
 * Network source - recv a stream from a network socket.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Packet
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Packet to stream - convert packet messages to a byte stream with labels
+* Stream to packet - convert a byte stream with labels to packet messages
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Serialize
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
