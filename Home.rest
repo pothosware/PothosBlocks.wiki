@@ -27,7 +27,7 @@ Utility
 
 * Black Hole - consumes all input data -- for testing purposes.
 * Delay - introduce runtime-configurable delay into a stream of elements.
-* Gateway - passively forward, drop, or backup -- for testing purposes.
+* Gateway - passively forward input to output, drop input, or backup.
 * Pacer - pace the flow rate of a stream of elements or messages.
 * Slot to message - convert a slot acceptor into a message producer.
 * Copier - copy input buffers to output buffers -- used for domain crossing.
