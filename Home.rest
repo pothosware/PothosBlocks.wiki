@@ -22,6 +22,12 @@ File
 * Binary file source - read a file into an output stream.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Filter
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* FIR Taps designer - emit taps signal when parameters changed.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Utility
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
