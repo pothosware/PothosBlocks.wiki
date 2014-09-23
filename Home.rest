@@ -26,6 +26,7 @@ Filter
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * FIR Taps designer - emit taps signal when parameters changed.
+* FIR Filter - interpolating and decimating/fixed and floating point
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Utility
@@ -40,7 +41,8 @@ Utility
 * Dynamic Router - passively forward inputs to outputs based on a configurable mapping.
 * Message to signal - convert an input message to a signal provider.
 * Periodic trigger - generate a well-timed signal event.
-* Stream probe - emit last seen stream element when triggered.
+* Stream probe - emit mean, RMS, or last seen element when triggered.
+* Finite release - stop forwarding after specified number of elements
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Network
