@@ -43,6 +43,8 @@ Utility
 * Periodic trigger - generate a well-timed signal event.
 * Stream probe - emit mean, RMS, or last seen element when triggered.
 * Finite release - stop forwarding after specified number of elements
+* Vector source - repeat a user specified numeric array for testing
+* Converter - convert input element stream to specified output type
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Network
@@ -60,6 +62,20 @@ Packet
 
 * Packet to stream - convert packet messages to a byte stream with labels
 * Stream to packet - convert a byte stream with labels to packet messages
+* Label deframer - convert an element stream to a packets use label delineators
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Digital
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Scrambler and descrambler block
+* Symbol to constellation mapper
+* Bit stream to symbol stream
+* Byte stream to symbol stream
+* Symbol stream to bit stream
+* Preamble correlator block
+* Differential encoder block
+* Differential decoder block
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Serialize
