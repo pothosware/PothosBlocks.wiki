@@ -27,6 +27,7 @@ Filter
 
 * FIR Taps designer - emit taps signal when parameters changed.
 * FIR Filter - interpolating and decimating/fixed and floating point
+* Envelope detector - single pole filter with attack/release/lookahead
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Utility
@@ -45,6 +46,9 @@ Utility
 * Finite release - stop forwarding after specified number of elements
 * Vector source - repeat a user specified numeric array for testing
 * Converter - convert input element stream to specified output type
+* Threshold - labels a stream when de/activation threshold is crossed
+* Relabeler - copied labels from one stream and applies it to another
+* Evaluator - evaluates an expression, input from slots, output signal
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Network
@@ -62,7 +66,8 @@ Packet
 
 * Packet to stream - convert packet messages to a byte stream with labels
 * Stream to packet - convert a byte stream with labels to packet messages
-* Label deframer - convert an element stream to a packets use label delineators
+* Simple MAC - addressable media access control layer layer
+* Simple LLC - logic link control for local ports and retransmission
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Digital
@@ -73,7 +78,9 @@ Digital
 * Bit stream to symbol stream
 * Byte stream to symbol stream
 * Symbol stream to bit stream
+* Symbol stream to byte stream
 * Preamble correlator block
+* Preamble framer block
 * Differential encoder block
 * Differential decoder block
 
