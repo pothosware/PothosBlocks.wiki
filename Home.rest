@@ -1,11 +1,12 @@
 ============================================
-General purpose processing blocks
+Pothos blocks toolkit
 ============================================
 
-The Pothos-Blocks project contains general blocks used for testing and demonstrative purposes.
+The Pothos-Blocks toolkit contains general blocks used for testing and demonstrative purposes.
 
 * Browse the code: https://github.com/pothosware/pothos-blocks
 * Open issues: https://github.com/pothosware/pothos-blocks/issues
+* Pothos homepage: https://github.com/pothosware/pothos/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Arithmetic
