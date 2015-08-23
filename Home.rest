@@ -52,6 +52,7 @@ Utility
 * Threshold - labels a stream when de/activation threshold is crossed
 * Relabeler - copied labels from one stream and applies it to another
 * Evaluator - evaluates an expression, input from slots, output signal
+* Wave trigger - sample input stream based on configurable trigger events
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Network
@@ -86,6 +87,8 @@ Digital
 * Preamble framer block
 * Differential encoder block
 * Differential decoder block
+* Frame inserter block
+* Frame synchronizer block
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Serialize
