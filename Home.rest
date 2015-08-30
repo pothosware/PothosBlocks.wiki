@@ -10,6 +10,8 @@ The toolkit contains general blocks used for testing and demonstrative purposes.
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 
+.. contents:: Blocks table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Event
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
