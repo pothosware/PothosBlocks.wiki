@@ -11,48 +11,24 @@ The toolkit contains general blocks used for testing and demonstrative purposes.
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Arithmetic
+Event
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-General purpose basic arithmetic block with support for addition, subtraction, multiplication, and division.
-This block also demonstrates the features of 1) feedback loops and 2) inline buffer substitution.
+Event blocks provide utilities to interface with the the signal and slots system.
+
+* Message to signal - convert an input message to a signal provider.
+* Slot to message - convert a slot acceptor into a message producer.
+* Periodic trigger - generate a well-timed signal event.
+* Evaluator - evaluates an expression, input from slots, output signal
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 File
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+The binary file blocks create an interface between a stream and a file resource.
+
 * Binary file sink - write an input data stream to a file.
 * Binary file source - read a file into an output stream.
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Filter
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-* FIR Taps designer - emit taps signal when parameters changed.
-* FIR Filter - interpolating and decimating/fixed and floating point
-* Envelope detector - single pole filter with attack/release/lookahead
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Utility
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-* Black Hole - consumes all input data -- for testing purposes.
-* Delay - introduce runtime-configurable delay into a stream of elements.
-* Gateway - passively forward input to output, drop input, or backup.
-* Pacer - pace the flow rate of a stream of elements or messages.
-* Slot to message - convert a slot acceptor into a message producer.
-* Copier - copy input buffers to output buffers -- used for domain crossing.
-* Dynamic Router - passively forward inputs to outputs based on a configurable mapping.
-* Message to signal - convert an input message to a signal provider.
-* Periodic trigger - generate a well-timed signal event.
-* Stream probe - emit mean, RMS, or last seen element when triggered.
-* Finite release - stop forwarding after specified number of elements
-* Vector source - repeat a user specified numeric array for testing
-* Converter - convert input element stream to specified output type
-* Threshold - labels a stream when de/activation threshold is crossed
-* Relabeler - copied labels from one stream and applies it to another
-* Evaluator - evaluates an expression, input from slots, output signal
-* Wave trigger - sample input stream based on configurable trigger events
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Network
@@ -68,27 +44,10 @@ The network blocks support flow control, binary streams, as well as serializing 
 Packet
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+The packet blocks provide a conversion between packet objects and label-annotated streams.
+
 * Packet to stream - convert packet messages to a byte stream with labels
 * Stream to packet - convert a byte stream with labels to packet messages
-* Simple MAC - addressable media access control layer layer
-* Simple LLC - logic link control for local ports and retransmission
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Digital
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-* Scrambler and descrambler block
-* Symbol to constellation mapper
-* Bit stream to symbol stream
-* Byte stream to symbol stream
-* Symbol stream to bit stream
-* Symbol stream to byte stream
-* Preamble correlator block
-* Preamble framer block
-* Differential encoder block
-* Differential decoder block
-* Frame inserter block
-* Frame synchronizer block
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Serialize
@@ -100,6 +59,20 @@ The serialize blocks can transform an aribitrary stream containing messages and 
 * Deserializer - convert an mVRL stream into a stream of messages and buffers.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Stream
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The stream blocks are misc blocks that operate on continuous streams of elements.
+
+* Converter - convert input element stream to specified output type
+* Copier - copy input buffers to output buffers -- used for domain crossing.
+* Delay - introduce runtime-configurable delay into a stream of elements.
+* Dynamic Router - passively forward inputs to outputs based on a configurable mapping.
+* Gateway - passively forward input to output, drop input, or backup.
+* Pacer - pace the flow rate of a stream of elements or messages.
+* Relabeler - copied labels from one stream and applies it to another
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Testers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -109,10 +82,9 @@ thus automating the generation and validation steps in some test cases.
 
 * Feeder source - feed arbitrary data into an output stream.
 * Collector sink - collect arbitrary data from an input stream.
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Waveform
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-* Waveform source - generate basic waveforms (sine, square...) with a lookup table implementation.
-* Noise source - generate basic noise patterns (gaussian, uniform...) with a lookup table implementation.
+* Black Hole - consumes all input data -- for testing purposes.
+* Finite release - stop forwarding after specified number of elements
+* Vector source - repeat a user specified numeric array for testing
+* Infinite source - infinite supply of objects for performance testing
+* Sporadic dropper - randomly drop objects for redundancy testing
+* Sporadic labeler - apply random labels to a stream for label testing
