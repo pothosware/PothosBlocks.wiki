@@ -5,7 +5,7 @@ Pothos Blocks Toolkit
 The Pothos blocks toolkit is a component of the `Pothos data-flow framework`_.
 The toolkit contains general blocks used for testing and demonstrative purposes.
 
-* Browse the code: https://github.com/pothosware/pothos-blocks
+* Browse the code: https://github.com/pothosware/PothosBlocks
 * Open issues: https://github.com/pothosware/PothosBlocks/issues
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
