@@ -66,13 +66,25 @@ Stream
 
 The stream blocks are misc blocks that operate on continuous streams of elements.
 
+* Clamp - constrain all elements between provided lower and higher bounds
 * Converter - convert input element stream to specified output type
 * Copier - copy input buffers to output buffers -- used for domain crossing.
+* Deinterleaver - deinterleave a stream into N channels
 * Delay - introduce runtime-configurable delay into a stream of elements.
 * Dynamic Router - passively forward inputs to outputs based on a configurable mapping.
 * Gateway - passively forward input to output, drop input, or backup.
+* Interleaver - interleave N channels into a single stream
+* Is Finite? - for each input, outputs 0 or 1, corresponding to if the element is finite
+* Is NaN? - for each input, outputs 0 or 1, corresponding to if the element is NaN
+* Is Negative? - for each input, outputs 0 or 1, corresponding to if the element is negative
+* Is Normal? - for each input, outputs 0 or 1, corresponding to if the element is `normal`_
+* Min/Max - for N channels, outputs 2 channels with the min and max per element
+* Mute - when a "mute" parameter is set, output zeros rather than forwarding the stream
 * Pacer - pace the flow rate of a stream of elements or messages.
 * Relabeler - copied labels from one stream and applies it to another
+* Repeat - repeat each element N times in the output stream
+
+_`normal`: https://en.wikipedia.org/wiki/Normal_number
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Testers
@@ -82,11 +94,15 @@ The test blocks are used for unit testing, by allowing the user to feed an input
 Also, the feeder source can generate pseudorandom test plans that can be validated by the collector sink;
 thus automating the generation and validation steps in some test cases.
 
+* Abort - test PothosFlow's handling of a topology crash
 * Feeder source - feed arbitrary data into an output stream.
 * Collector sink - collect arbitrary data from an input stream.
+* Constant source - set all outputs to a given constant value
 * Black Hole - consumes all input data -- for testing purposes.
 * Finite release - stop forwarding after specified number of elements
 * Vector source - repeat a user specified numeric array for testing
 * Infinite source - infinite supply of objects for performance testing
 * Sporadic dropper - randomly drop objects for redundancy testing
 * Sporadic labeler - apply random labels to a stream for label testing
+* Sporadic NaN - set random elements to NaN to test handling in downstream blocks
+* Sporadic Infinities - set random elements to Infinity to test handling in downstream blocks
