@@ -84,7 +84,7 @@ The stream blocks are misc blocks that operate on continuous streams of elements
 * Relabeler - copied labels from one stream and applies it to another
 * Repeat - repeat each element N times in the output stream
 
-_`normal`: https://en.wikipedia.org/wiki/Normal_number
+.. _`normal`: https://en.wikipedia.org/wiki/Normal_number
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Testers
